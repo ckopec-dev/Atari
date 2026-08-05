@@ -1,0 +1,15 @@
+{
+"constants":[
+
+]
+,"labels":[
+{"name":"LOOP","addr":8192,"file":"theapp.asm","ln":10},
+{"name":"BOOT_THIS","addr":8192,"file":"theapp.asm","ln":9}
+]
+,"macros":[
+
+]
+,"includes":[
+{"file":"theapp.asm"}
+]
+}
